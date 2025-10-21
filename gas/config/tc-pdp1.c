@@ -23,6 +23,10 @@ const pseudo_typeS md_pseudo_table[] =
 
   { "space", s_pdp1_space, 0},
   { "skip", s_pdp1_space, 0},
+
+  { "ascii", stringer, 24},
+  { "asciz", stringer, 24 + 1},
+
   {0, 0, 0}
 };
 

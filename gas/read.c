@@ -5379,6 +5379,9 @@ stringer_append_char (int c, int bitsize)
       FRAG_APPEND_1_CHAR (0);
       FRAG_APPEND_1_CHAR (0);
       /* Fall through.  */
+    case 24:
+      FRAG_APPEND_1_CHAR (0);
+      /* Fall through.  */
     case 16:
       FRAG_APPEND_1_CHAR (0);
       /* Fall through.  */
